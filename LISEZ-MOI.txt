@@ -1,0 +1,3 @@
+Trouv'Auto V1.0
+Créer un dépôt GitHub trouvauto, envoyer les cinq fichiers web à la racine, puis Settings > Pages > Deploy from a branch > main > / (root). Ouvrir l'adresse HTTPS fournie. Android : menu Chrome > Installer l'application. iPhone : Safari > Partager > Sur l'écran d'accueil.
+Autoriser caméra et localisation. La dictée dépend du navigateur et peut utiliser un service distant. Les données de stationnement sont locales ; Google Maps est externe. Une photo sans GPS reste possible. L'application ne suit pas la position en arrière-plan. Le stockage peut être effacé par le navigateur ou l'utilisateur. Tester les permissions et le mode hors connexion sur le téléphone après installation.

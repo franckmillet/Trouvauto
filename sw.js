@@ -1,4 +1,4 @@
-const CACHE='trouvauto-v3.1';
+const CACHE='trouvauto-v3.2';
 const FILES=[
   './',
   './index.html',
